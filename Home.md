@@ -106,4 +106,4 @@ In JavaScript, functions already have `.bind` so it is hard to know the
 usefulness of this trick.
 
 References
-@/Simon_, @/Okku
+@/Simon_, @/Okku, @/ThatsNoMoon
